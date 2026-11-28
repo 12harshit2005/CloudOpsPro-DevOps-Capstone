@@ -1,0 +1,2 @@
+{"timestamp":"2026-11-28T10:15:00Z","level":"INFO","message":"GET /health 200","service":"cloudops-api"}
+{"timestamp":"2026-11-28T10:15:03Z","level":"INFO","message":"POST /tasks 201","service":"cloudops-api"}
